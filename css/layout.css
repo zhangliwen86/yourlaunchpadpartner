@@ -44,11 +44,13 @@
     position:absolute; left:0; right:0; top:100%;
     background:var(--c-navy); border-bottom:1px solid rgba(242,236,221,.16);
     padding:10px var(--shell-pad-mobile) 18px;
+    max-height:calc(100dvh - 76px); overflow-y:auto;
   }
-  .main-nav.is-open ul a:not(.btn){ padding:13px 6px; }
+  .main-nav.is-open ul a:not(.btn){ display:flex; align-items:center; width:100%; min-height:44px; padding:13px 6px; }
+  .main-nav.is-open ul a.header-whatsapp{ justify-content:flex-start; }
   .main-nav .btn{ display:none; }
   .main-nav.is-open .btn{
-    display:inline-block; margin:10px 6px 0; text-align:center;
+    display:flex; align-items:center; justify-content:center; width:100%; min-height:44px; margin:10px 0 0; text-align:center;
   }
   .nav-toggle{
     display:flex; flex-direction:column; justify-content:center; align-items:center;
