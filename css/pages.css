@@ -117,3 +117,32 @@ html:not(.js-enabled) .sp-preview .shot-frame-img:first-child{ opacity:1; }
 
 #showcase-same-process .statement-block{ max-width:760px; }
 
+/* ---------- Free templates page (/templates/) ----------
+   Append to css/pages.css. Reuses .showcase-project, .principle-row,
+   .btn and .closing; these rules only cover what is new. */
+#templates-list{ padding-top:0; }
+#templates-list .tpl:first-child{ border-top:0; padding-top:8px; }
+.tpl .sp-body{ grid-template-columns:5fr 7fr; }
+.tpl .sp-desc{ font-size:16.5px; opacity:.92; margin-bottom:14px; }
+.tpl .sp-demo{ opacity:.7; }
+.tpl-points{ list-style:none; margin:0 0 16px; padding:0; }
+.tpl-points li{ position:relative; padding:5px 0 5px 20px; font-size:15px; opacity:.88; }
+.tpl-points li::before{ content:'+'; position:absolute; left:0; font-family:var(--font-mono); color:var(--c-gold); }
+.tpl-nowrap{ white-space:nowrap; }
+.tpl-note{ font-size:13.5px; opacity:.7; margin:14px 0 0; }
+.tpl-shot{ border:1px solid var(--line-strong); background:#fff; }
+.tpl-shot img{ display:block; width:100%; height:auto; }
+.tpl-terms{ margin-top:36px; padding-top:22px; }
+.tpl-label{ display:inline-block; font-family:var(--font-mono); font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--c-navy); border:1px solid var(--line-strong); padding:5px 10px; margin-bottom:12px; }
+.tpl-terms p{ font-size:15px; line-height:1.5; max-width:66ch; opacity:.88; margin:0; }
+@media (max-width:900px){ .tpl .sp-body{ grid-template-columns:1fr; gap:26px; } .tpl-shot{ order:-1; } }
+@media (max-width:640px){ .tpl{ grid-template-columns:1fr; gap:10px; } }
+
+/* Compact full navigation now that Templates adds a sixth link. */
+@media (min-width:901px) and (max-width:1024px){
+  .site-header .shell{ gap:14px; }
+  .site-header .wordmark{ white-space:nowrap; }
+  .site-header .main-nav ul{ gap:3px; }
+  .site-header .main-nav a:not(.btn){ padding:9px 8px; white-space:nowrap; }
+  .site-header .main-nav .btn{ padding:11px 12px; margin-left:3px; white-space:nowrap; }
+}
