@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17100f">
+<title>VESPER — Compose a scent that belongs to you</title>
+<meta name="description" content="A fictional luxury fragrance atelier. Explore the three layers of a scent and compose a bespoke fragrance in an interactive design experience.">
+<link rel="preload" href="assets/hero.webp" as="image"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header class="header"><a class="wordmark" href="#top" aria-label="Vesper home">VESPER<span>SCENT ATELIER</span></a><nav aria-label="Main"><a href="#art">The art</a><a href="#atelier">The atelier</a><a href="#signature">Your signature</a></nav><a class="nav-action" href="#atelier">Compose a scent</a><button class="menu-btn" aria-label="Open navigation" aria-expanded="false">Menu</button></header>
+<main id="main">
+<section class="hero" id="top">
+<div class="hero-picture"></div><div class="hero-shade"></div>
+<div class="hero-copy">
+<p class="eyebrow">The intimate art of fragrance</p>
+<h1>Leave a trace<br>of <span>wonder.</span></h1>
+<p>A moment, remembered in scent. Enter the atelier and make a fragrance as singular as you are.</p>
+<a class="button light" href="#atelier">Compose your signature</a>
+</div>
+<div class="hero-index"><span>01 / The atelier</span><span class="line"></span><a href="#art">Discover the notes</a></div>
+</section>
+<section class="intro" id="art">
+<div class="intro-copy reveal"><p class="eyebrow dark">A perfume unfolds in layers</p><h2>First an impression.<br>Then a feeling.<br>Last, a <em>memory.</em></h2><p>Every fragrance is a conversation between three notes. The brightest arrives first. The heart reveals its character. The base lingers after everything else fades.</p></div>
+<div class="note-gallery">
+<article class="note-scene reveal"><div class="note-photo top-photo"></div><div class="note-caption"><span>THE OPENING</span><h3>Light</h3><p>Citrus, tea, spice.</p></div></article>
+<article class="note-scene reveal"><div class="note-photo heart-photo"></div><div class="note-caption"><span>THE HEART</span><h3>Feeling</h3><p>Petals, softness, intrigue.</p></div></article>
+<article class="note-scene reveal"><div class="note-photo base-photo"></div><div class="note-caption"><span>THE IMPRESSION</span><h3>Depth</h3><p>Wood, amber, warmth.</p></div></article>
+</div></section>
+<section id="atelier" class="atelier">
+<div class="atelier-intro reveal"><p class="eyebrow">The bespoke experience</p><h2>Compose your own.</h2><p>Three accords, one signature. Select a note from each layer and watch your composition take shape.</p></div>
+<div class="composer">
+<div class="lab-wrap">
+<div class="lab" id="lab">
+<div class="lab-glow"></div><div class="lab-grid"></div>
+<p class="lab-tag">VESPER / <span id="edition">01</span></p><p class="lab-tag right">LIVE COMPOSITION</p>
+<div class="bottle-area">
+<div class="bottle" role="img" aria-label="Bespoke perfume bottle with changing coloured liquid">
+<img src="assets/bottle.webp" alt="" width="800" height="1200" draggable="false">
+<div class="liquid-tint" aria-hidden="true"></div>
+<div class="photo-label" aria-hidden="true"><div class="pack-brand">VESPER</div><div class="pack-sub">SCENT ATELIER</div><div class="pack-rule"></div><div class="pack-title"><span id="label1">GOLDEN</span><span id="label2">REVERIE</span></div><div class="pack-size" id="labelSize">EAU DE PARFUM · 50 ML</div></div>
+</div>
+<div class="drop" aria-hidden="true"></div><div class="bottle-halo"></div>
+</div>
+<div class="lab-bottom"><span>YOUR SIGNATURE</span><strong id="liveName">Golden Reverie</strong><p id="accordLine">Bergamot · Rose · Amber</p><div class="lab-meter" aria-hidden="true"><i id="meter0"></i><i id="meter1"></i><i id="meter2"></i></div></div>
+</div>
+</div>
+<div class="controls">
+<div class="steps" aria-label="Your scent formula">
+<fieldset class="accord"><legend><span>01</span> The opening <small>TOP NOTE</small></legend><p>The first impression, bright and fleeting.</p><div class="options" data-layer="0"></div></fieldset>
+<fieldset class="accord"><legend><span>02</span> The heart <small>HEART NOTE</small></legend><p>The personality that blooms on skin.</p><div class="options" data-layer="1"></div></fieldset>
+<fieldset class="accord"><legend><span>03</span> The depth <small>BASE NOTE</small></legend><p>The warmth that leaves a lasting memory.</p><div class="options" data-layer="2"></div></fieldset>
+</div>
+<div class="finishing"><label for="personalName">Name your signature <span>(optional)</span></label><input id="personalName" type="text" maxlength="22" placeholder="Give it a name" autocomplete="off"><fieldset class="sizes"><legend>Choose your flacon</legend><div class="size-row" id="sizes"><button type="button" data-size="30" aria-pressed="false">30 ml<span>S$88</span></button><button type="button" data-size="50" aria-pressed="true">50 ml<span>S$128</span></button><button type="button" data-size="100" aria-pressed="false">100 ml<span>S$198</span></button></div></fieldset></div>
+<button class="button light finish-button" id="finish">Reveal my signature <span id="price">S$128</span></button>
+<p class="hint">Fictional atelier · No real purchase or payment.</p>
+</div>
+</div>
+</section>
+<section class="signature" id="signature">
+<div class="signature-art"><img src="assets/hero.webp" alt="Sculpted glass perfume bottle catching golden light" loading="lazy"></div>
+<div class="signature-copy reveal"><p class="eyebrow dark">The final impression</p><h2>Made of memories.</h2><p>There is no single correct combination. The beauty of a signature fragrance is in how it feels like you.</p><div class="signature-card"><span>YOUR CURRENT COMPOSITION</span><h3 id="finalName">Golden Reverie</h3><div id="finalNotes">Bergamot / Rose / Amber</div><p id="finalDesc">Luminous citrus, velvety petals and resinous warmth.</p><button id="viewSignature" class="button dark-button">View your scent card</button></div></div>
+</section>
+</main>
+<footer><div><a class="wordmark" href="#top">VESPER<span>SCENT ATELIER</span></a></div><p>Fictional luxury fragrance experience. A creative website demonstration by Your Launchpad Partner.</p><a href="#top">Back to top</a></footer>
+<dialog id="receipt" aria-labelledby="receipt-title"><form method="dialog" class="dialog-shell"><button class="close" aria-label="Close scent card" value="close">×</button><p class="eyebrow dark">The Vesper atelier</p><h2 id="receipt-title">Your signature</h2><div class="receipt-decoration" aria-hidden="true"><span></span><span></span><span></span></div><h3 id="receiptName">Golden Reverie</h3><p id="receiptDesc"></p><dl id="receiptNotes"></dl><div class="receipt-total"><span id="receiptSize">50 ml eau de parfum</span><strong id="receiptPrice">S$128</strong></div><p class="hint">This is a fictional showcase. No order is placed.</p><a class="button dark-button" id="download" download="Vesper-scent-card.png" href="#">Save scent card</a><button class="text-button" value="close">Continue exploring</button></form></dialog>
+<div class="announce" id="announce" aria-live="polite"></div>
+<script src="script.js"></script>
+</body></html>
