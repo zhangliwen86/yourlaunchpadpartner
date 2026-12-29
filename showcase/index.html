@@ -131,6 +131,16 @@
   ]
 }
 </script>
+<style>
+#showcase-projects .sp-group-title{font-family:var(--font-mono);font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--teal-acc);margin:34px 0 14px;display:flex;align-items:center;gap:12px}
+#showcase-projects .sp-group-title span{font-size:11px;opacity:.72}
+#showcase-projects .sp-earlier{margin-top:44px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+#showcase-projects .sp-earlier summary{cursor:pointer;padding:22px 0;font-size:18px;font-weight:600;color:inherit}
+#showcase-projects .sp-earlier summary:focus-visible{outline:2px solid var(--teal-acc);outline-offset:4px}
+#showcase-projects .sp-earlier-note{font-size:14px;opacity:.75;margin:0 0 18px}
+#showcase-projects .sp-earlier .showcase-project:last-child{border-bottom:0}
+@media(max-width:600px){#showcase-projects .sp-group-title{margin-top:28px}#showcase-projects .sp-earlier{margin-top:30px}}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -205,13 +215,130 @@
       <div class="col-idx"><p class="kicker reveal">The examples</p></div>
       <div class="col-main reveal">
         <h2>Different businesses. Different possibilities.</h2>
-        <p style="opacity:.75; font-size:15.5px; max-width:56ch;">Different businesses need their websites to do different things. Here's what that looks like in practice.</p>
+        <p style="opacity:.75; font-size:15.5px; max-width:56ch;">Explore six featured experiences and five practical business websites, with three earlier concepts available below.</p>
 
         <div class="sp-list">
-
-          <!-- 01 MORROW DELIVERY -->
+          <h3 class="sp-group-title">Featured experiences <span>6</span></h3>
+          <!-- 01 VORTICE -->
           <div class="showcase-project">
             <div class="sp-num" data-of="/ 14">01</div>
+            <div class="sp-body">
+              <div>
+                <p class="sp-category">Luxury automotive / concept atelier</p>
+                <h3 class="sp-name">VORTICE</h3>
+                <p class="sp-desc">A fictional bespoke hypercar atelier with selectable finishes, cockpit views and an alpine closed-course cinematic preview.</p>
+                <p class="sp-demo">Demonstrates: an interactive car configurator, selectable interior views, an engine sound preview and AI-generated driver-eye film with simulated telemetry. No real vehicle sales or bookings.</p>
+                <a class="learn sp-link" href="/showcase/vortice/" target="_blank" rel="noopener" aria-label="View VORTICE demo website (opens in a new tab)">View the demo website →</a>
+              </div>
+              <a class="sp-preview" href="/showcase/vortice/" target="_blank" rel="noopener" aria-label="Preview VORTICE concept car — opens the demo in a new tab">
+                <div class="shot-frame">
+                  <img class="shot-frame-img is-active" src="vortice/assets/hero.webp" alt="VORTICE — the fictional VORTICE concept car" loading="lazy">
+                </div>
+              </a>
+            </div>
+          </div>
+          <!-- 02 SKYWARD ATOLL -->
+          <div class="showcase-project">
+            <div class="sp-num" data-of="/ 14">02</div>
+            <div class="sp-body">
+              <div>
+                <p class="sp-category">Entertainment / theme park</p>
+                <h3 class="sp-name">Skyward Atoll</h3>
+                <p class="sp-desc">A fictional coastal theme park with three selectable roller coaster rides, from a sunset cliff drop to a luminous night ride.</p>
+                <p class="sp-demo">Demonstrates: three AI-generated cinematic front-seat previews, interactive stylised ride simulations and gentle-camera controls. Fictional concept; no real rides, tickets or bookings.</p>
+                <a class="learn sp-link" href="/showcase/skyward-atoll/" target="_blank" rel="noopener" aria-label="View Skyward Atoll demo website (opens in a new tab)">View the demo website →</a>
+              </div>
+              <a class="sp-preview" href="/showcase/skyward-atoll/" target="_blank" rel="noopener" aria-label="Preview Skyward Atoll theme park — opens the demo in a new tab">
+                <div class="shot-frame">
+                  <img class="shot-frame-img is-active" src="skyward-atoll/assets/hero.webp" alt="Skyward Atoll — the fictional Skyward Atoll theme park" loading="lazy">
+                </div>
+              </a>
+            </div>
+          </div>
+          <!-- 03 VESPER -->
+          <div class="showcase-project">
+            <div class="sp-num" data-of="/ 14">03</div>
+            <div class="sp-body">
+              <div>
+                <p class="sp-category">Luxury retail / fragrance</p>
+                <h3 class="sp-name">VESPER</h3>
+                <p class="sp-desc">A fictional scent atelier where visitors blend top, heart and base notes to compose a signature fragrance.</p>
+                <p class="sp-demo">Demonstrates: an interactive scent composer, bottle-size selection and a downloadable scent card. AI-assisted imagery; no real products, sales or orders.</p>
+                <a class="learn sp-link" href="/showcase/vesper/" target="_blank" rel="noopener" aria-label="View VESPER demo website (opens in a new tab)">View the demo website →</a>
+              </div>
+              <a class="sp-preview" href="/showcase/vesper/" target="_blank" rel="noopener" aria-label="Preview VESPER scent atelier — opens the demo in a new tab">
+                <div class="shot-frame">
+                  <img class="shot-frame-img is-active" src="vesper/assets/hero.webp" alt="VESPER — the fictional VESPER scent atelier" loading="lazy">
+                </div>
+              </a>
+            </div>
+          </div>
+          <!-- 04 MAISON AURÉOLE -->
+          <div class="showcase-project">
+            <div class="sp-num" data-of="/ 14">04</div>
+            <div class="sp-body">
+              <div>
+                <p class="sp-category">Luxury retail / watchmaking</p>
+                <h3 class="sp-name">Maison Auréole</h3>
+                <p class="sp-desc">A fictional luxury watch boutique where visitors choose a precious-metal finish, then explore the anatomy of a mechanical timepiece.</p>
+                <p class="sp-demo">Demonstrates: a curved product carousel, interactive exploded-view layers, illustrative moving gears and selectable finishes. AI-assisted imagery; no real products, sales or orders.</p>
+                <a class="learn sp-link" href="/showcase/maison-aureole/" target="_blank" rel="noopener" aria-label="View Maison Auréole demo website (opens in a new tab)">View the demo website →</a>
+              </div>
+              <a class="sp-preview" href="/showcase/maison-aureole/" target="_blank" rel="noopener" aria-label="Preview Maison Auréole watches — opens the demo in a new tab">
+                <div class="shot-frame">
+                  <img class="shot-frame-img is-active" src="maison-aureole/preview.jpg" alt="Maison Auréole — three fictional watch finishes in a curved gallery" loading="lazy">
+                </div>
+              </a>
+            </div>
+          </div>
+          <!-- 05 THE FLOWER ATELIER -->
+          <div class="showcase-project">
+            <div class="sp-num" data-of="/ 14">05</div>
+            <div class="sp-body">
+              <div>
+                <p class="sp-category">Retail / artisan florist</p>
+                <h3 class="sp-name">The Flower Atelier</h3>
+                <p class="sp-desc">A fictional florist where visitors follow blooms from the garden into an elegant shop and create a bouquet stem by stem.</p>
+                <p class="sp-demo">Demonstrates: smooth cinematic scrolling and scene transitions, a live bouquet builder, wrapping choices, sample pricing and simulated ordering. AI-assisted imagery; no real orders or payments are collected.</p>
+                <a class="learn sp-link" href="/showcase/flower-atelier/" target="_blank" rel="noopener" aria-label="View The Flower Atelier demo website (opens in a new tab)">View the demo website →</a>
+              </div>
+              <a class="sp-preview sp-cycle" href="/showcase/flower-atelier/" target="_blank" rel="noopener" data-interval="3200" aria-label="Preview the fictional Flower Atelier garden, shop and flower bar scene artwork — opens the demo website in a new tab">
+                <div class="shot-frame">
+                  <img class="shot-frame-img is-active" aria-hidden="false" src="flower-atelier/garden-harvest.webp" alt="The Flower Atelier — garden harvesting scene artwork" loading="lazy">
+                  <template class="shot-more">
+                    <img class="shot-frame-img" aria-hidden="true" src="flower-atelier/storefront.webp" alt="The Flower Atelier — elegant storefront scene artwork">
+                    <img class="shot-frame-img" aria-hidden="true" src="flower-atelier/workbench.webp" alt="The Flower Atelier — flower bar scene artwork">
+                  </template>
+                </div>
+              </a>
+            </div>
+          </div>
+          <!-- 06 STACK &amp; SAVOR -->
+          <div class="showcase-project">
+            <div class="sp-num" data-of="/ 14">06</div>
+            <div class="sp-body">
+              <div>
+                <p class="sp-category">F&amp;B / sandwich shop</p>
+                <h3 class="sp-name">Stack &amp; Savor</h3>
+                <p class="sp-desc">A fictional artisan sandwich shop where customers step inside, explore the counter and build their own sandwich.</p>
+                <p class="sp-demo">Demonstrates: a cinematic storefront journey, interactive sandwich layers, live sample nutrition and pricing estimates, and simulated ordering. No real orders or payments are collected.</p>
+                <a class="learn sp-link" href="/showcase/stack-and-savor/" target="_blank" rel="noopener" aria-label="View the Stack &amp; Savor demo website (opens in a new tab)">View the demo website →</a>
+              </div>
+              <a class="sp-preview sp-cycle" href="/showcase/stack-and-savor/" target="_blank" rel="noopener" data-interval="3200" aria-label="Preview cycling through the Stack &amp; Savor storefront, interior and counter scene artwork — opens the demo website in a new tab">
+                <div class="shot-frame">
+                  <img class="shot-frame-img is-active" aria-hidden="false" src="stack-and-savor/deli-exterior.webp" alt="Stack &amp; Savor — cinematic storefront scene artwork" loading="lazy">
+                  <template class="shot-more">
+                    <img class="shot-frame-img" aria-hidden="true" src="stack-and-savor/deli-entry.webp" alt="Stack &amp; Savor — deli interior scene artwork">
+                    <img class="shot-frame-img" aria-hidden="true" src="stack-and-savor/deli-counter.webp" alt="Stack &amp; Savor — ingredient counter scene artwork">
+                  </template>
+                </div>
+              </a>
+            </div>
+          </div>
+          <h3 class="sp-group-title">Practical business websites <span>5</span></h3>
+          <!-- 07 MORROW DELIVERY -->
+          <div class="showcase-project">
+            <div class="sp-num" data-of="/ 14">07</div>
             <div class="sp-body">
               <div>
                 <p class="sp-category">Courier / delivery services</p>
@@ -233,35 +360,9 @@
               </a>
             </div>
           </div>
-
-          <!-- 02 PETAL &amp; POISE -->
+          <!-- 08 STILLROOM STUDIO -->
           <div class="showcase-project">
-            <div class="sp-num" data-of="/ 14">02</div>
-            <div class="sp-body">
-              <div>
-                <p class="sp-category">Boutique florist</p>
-                <h3 class="sp-name">Petal &amp; Poise</h3>
-                <p class="sp-desc">A fictional boutique florist whose website starts from the feeling a bouquet should have, not the flower names.</p>
-                <p class="sp-demo">Demonstrates: floral art direction, interactive flower details and a guided bouquet brief.</p>
-                <a class="learn sp-link" href="/showcase/petal-and-poise/" target="_blank" rel="noopener" aria-label="View the Petal &amp; Poise demo website (opens in a new tab)">View the demo website →</a>
-              </div>
-              <a class="sp-preview sp-cycle" href="/showcase/petal-and-poise/" target="_blank" rel="noopener" data-interval="3200" aria-label="Preview cycling through screenshots of Petal &amp; Poise’s home page, a flower close-up, the mood choices, the bouquet brief and a completed brief — opens the demo website in a new tab">
-                <div class="shot-frame">
-                  <img class="shot-frame-img is-active" aria-hidden="false" src="../assets/showcase/petal-and-poise-home.webp" alt="Petal &amp; Poise — Home page" width="1200" height="750" loading="lazy">
-                  <template class="shot-more">
-                    <img class="shot-frame-img" aria-hidden="true" src="../assets/showcase/petal-and-poise-flower-detail.webp" alt="Petal &amp; Poise — Home page with a flower close-up open" width="1200" height="750">
-                    <img class="shot-frame-img" aria-hidden="true" src="../assets/showcase/petal-and-poise-moods.webp" alt="Petal &amp; Poise — Mood choices on the home page" width="1200" height="750">
-                    <img class="shot-frame-img" aria-hidden="true" src="../assets/showcase/petal-and-poise-brief.webp" alt="Petal &amp; Poise — Bouquet brief (demo), step 1" width="1200" height="750">
-                    <img class="shot-frame-img" aria-hidden="true" src="../assets/showcase/petal-and-poise-brief-complete.webp" alt="Petal &amp; Poise — Completed sample bouquet brief" width="1200" height="750">
-                  </template>
-                </div>
-              </a>
-            </div>
-          </div>
-
-          <!-- 03 STILLROOM STUDIO -->
-          <div class="showcase-project">
-            <div class="sp-num" data-of="/ 14">03</div>
+            <div class="sp-num" data-of="/ 14">08</div>
             <div class="sp-body">
               <div>
                 <p class="sp-category">Interior design / HDB resale homes</p>
@@ -282,10 +383,9 @@
               </a>
             </div>
           </div>
-
-          <!-- 04 FOLD &amp; CRUMB -->
+          <!-- 09 FOLD &amp; CRUMB -->
           <div class="showcase-project">
-            <div class="sp-num" data-of="/ 14">04</div>
+            <div class="sp-num" data-of="/ 14">09</div>
             <div class="sp-body">
               <div>
                 <p class="sp-category">Bakery / celebration bakes</p>
@@ -306,10 +406,9 @@
               </a>
             </div>
           </div>
-
-          <!-- 05 SECOND DESK -->
+          <!-- 10 SECOND DESK -->
           <div class="showcase-project">
-            <div class="sp-num" data-of="/ 14">05</div>
+            <div class="sp-num" data-of="/ 14">10</div>
             <div class="sp-body">
               <div>
                 <p class="sp-category">Business advisory / consultancy</p>
@@ -330,10 +429,9 @@
               </a>
             </div>
           </div>
-
-          <!-- 06 SHELF LIFE -->
+          <!-- 11 SHELF LIFE -->
           <div class="showcase-project">
-            <div class="sp-num" data-of="/ 14">06</div>
+            <div class="sp-num" data-of="/ 14">11</div>
             <div class="sp-body">
               <div>
                 <p class="sp-category">Collector toys / pop-culture retail</p>
@@ -355,10 +453,36 @@
               </a>
             </div>
           </div>
-
-          <!-- 07 FERN & BEANS CAFÉ -->
+          <details class="sp-earlier">
+            <summary>Earlier concepts (3)</summary>
+            <p class="sp-earlier-note">Explore three earlier design studies. Their original demos and previews remain available here.</p>
+          <!-- 12 PETAL &amp; POISE -->
           <div class="showcase-project">
-            <div class="sp-num" data-of="/ 14">07</div>
+            <div class="sp-num" data-of="/ 14">12</div>
+            <div class="sp-body">
+              <div>
+                <p class="sp-category">Boutique florist</p>
+                <h3 class="sp-name">Petal &amp; Poise</h3>
+                <p class="sp-desc">A fictional boutique florist whose website starts from the feeling a bouquet should have, not the flower names.</p>
+                <p class="sp-demo">Demonstrates: floral art direction, interactive flower details and a guided bouquet brief.</p>
+                <a class="learn sp-link" href="/showcase/petal-and-poise/" target="_blank" rel="noopener" aria-label="View the Petal &amp; Poise demo website (opens in a new tab)">View the demo website →</a>
+              </div>
+              <a class="sp-preview sp-cycle" href="/showcase/petal-and-poise/" target="_blank" rel="noopener" data-interval="3200" aria-label="Preview cycling through screenshots of Petal &amp; Poise’s home page, a flower close-up, the mood choices, the bouquet brief and a completed brief — opens the demo website in a new tab">
+                <div class="shot-frame">
+                  <img class="shot-frame-img is-active" aria-hidden="false" src="../assets/showcase/petal-and-poise-home.webp" alt="Petal &amp; Poise — Home page" width="1200" height="750" loading="lazy">
+                  <template class="shot-more">
+                    <img class="shot-frame-img" aria-hidden="true" src="../assets/showcase/petal-and-poise-flower-detail.webp" alt="Petal &amp; Poise — Home page with a flower close-up open" width="1200" height="750">
+                    <img class="shot-frame-img" aria-hidden="true" src="../assets/showcase/petal-and-poise-moods.webp" alt="Petal &amp; Poise — Mood choices on the home page" width="1200" height="750">
+                    <img class="shot-frame-img" aria-hidden="true" src="../assets/showcase/petal-and-poise-brief.webp" alt="Petal &amp; Poise — Bouquet brief (demo), step 1" width="1200" height="750">
+                    <img class="shot-frame-img" aria-hidden="true" src="../assets/showcase/petal-and-poise-brief-complete.webp" alt="Petal &amp; Poise — Completed sample bouquet brief" width="1200" height="750">
+                  </template>
+                </div>
+              </a>
+            </div>
+          </div>
+          <!-- 13 FERN & BEANS CAFÉ -->
+          <div class="showcase-project">
+            <div class="sp-num" data-of="/ 14">13</div>
             <div class="sp-body">
               <div>
                 <p class="sp-category">F&amp;B / café</p>
@@ -379,10 +503,9 @@
               </a>
             </div>
           </div>
-
-          <!-- 08 NINTH DRAFT -->
+          <!-- 14 NINTH DRAFT -->
           <div class="showcase-project">
-            <div class="sp-num" data-of="/ 14">08</div>
+            <div class="sp-num" data-of="/ 14">14</div>
             <div class="sp-body">
               <div>
                 <p class="sp-category">Creative / digital design studio</p>
@@ -404,128 +527,7 @@
               </a>
             </div>
           </div>
-
-          <!-- 09 STACK &amp; SAVOR -->
-          <div class="showcase-project">
-            <div class="sp-num" data-of="/ 14">09</div>
-            <div class="sp-body">
-              <div>
-                <p class="sp-category">F&amp;B / sandwich shop</p>
-                <h3 class="sp-name">Stack &amp; Savor</h3>
-                <p class="sp-desc">A fictional artisan sandwich shop where customers step inside, explore the counter and build their own sandwich.</p>
-                <p class="sp-demo">Demonstrates: a cinematic storefront journey, interactive sandwich layers, live sample nutrition and pricing estimates, and simulated ordering. No real orders or payments are collected.</p>
-                <a class="learn sp-link" href="/showcase/stack-and-savor/" target="_blank" rel="noopener" aria-label="View the Stack &amp; Savor demo website (opens in a new tab)">View the demo website →</a>
-              </div>
-              <a class="sp-preview sp-cycle" href="/showcase/stack-and-savor/" target="_blank" rel="noopener" data-interval="3200" aria-label="Preview cycling through the Stack &amp; Savor storefront, interior and counter scene artwork — opens the demo website in a new tab">
-                <div class="shot-frame">
-                  <img class="shot-frame-img is-active" aria-hidden="false" src="stack-and-savor/deli-exterior.webp" alt="Stack &amp; Savor — cinematic storefront scene artwork" loading="lazy">
-                  <template class="shot-more">
-                    <img class="shot-frame-img" aria-hidden="true" src="stack-and-savor/deli-entry.webp" alt="Stack &amp; Savor — deli interior scene artwork">
-                    <img class="shot-frame-img" aria-hidden="true" src="stack-and-savor/deli-counter.webp" alt="Stack &amp; Savor — ingredient counter scene artwork">
-                  </template>
-                </div>
-              </a>
-            </div>
-          </div>
-
-          <!-- 10 THE FLOWER ATELIER -->
-          <div class="showcase-project">
-            <div class="sp-num" data-of="/ 14">10</div>
-            <div class="sp-body">
-              <div>
-                <p class="sp-category">Retail / artisan florist</p>
-                <h3 class="sp-name">The Flower Atelier</h3>
-                <p class="sp-desc">A fictional florist where visitors follow blooms from the garden into an elegant shop and create a bouquet stem by stem.</p>
-                <p class="sp-demo">Demonstrates: smooth cinematic scrolling and scene transitions, a live bouquet builder, wrapping choices, sample pricing and simulated ordering. AI-assisted imagery; no real orders or payments are collected.</p>
-                <a class="learn sp-link" href="/showcase/flower-atelier/" target="_blank" rel="noopener" aria-label="View The Flower Atelier demo website (opens in a new tab)">View the demo website →</a>
-              </div>
-              <a class="sp-preview sp-cycle" href="/showcase/flower-atelier/" target="_blank" rel="noopener" data-interval="3200" aria-label="Preview the fictional Flower Atelier garden, shop and flower bar scene artwork — opens the demo website in a new tab">
-                <div class="shot-frame">
-                  <img class="shot-frame-img is-active" aria-hidden="false" src="flower-atelier/garden-harvest.webp" alt="The Flower Atelier — garden harvesting scene artwork" loading="lazy">
-                  <template class="shot-more">
-                    <img class="shot-frame-img" aria-hidden="true" src="flower-atelier/storefront.webp" alt="The Flower Atelier — elegant storefront scene artwork">
-                    <img class="shot-frame-img" aria-hidden="true" src="flower-atelier/workbench.webp" alt="The Flower Atelier — flower bar scene artwork">
-                  </template>
-                </div>
-              </a>
-            </div>
-          </div>
-
-          <!-- 11 MAISON AURÉOLE -->
-          <div class="showcase-project">
-            <div class="sp-num" data-of="/ 14">11</div>
-            <div class="sp-body">
-              <div>
-                <p class="sp-category">Luxury retail / watchmaking</p>
-                <h3 class="sp-name">Maison Auréole</h3>
-                <p class="sp-desc">A fictional luxury watch boutique where visitors choose a precious-metal finish, then explore the anatomy of a mechanical timepiece.</p>
-                <p class="sp-demo">Demonstrates: a curved product carousel, interactive exploded-view layers, illustrative moving gears and selectable finishes. AI-assisted imagery; no real products, sales or orders.</p>
-                <a class="learn sp-link" href="/showcase/maison-aureole/" target="_blank" rel="noopener" aria-label="View Maison Auréole demo website (opens in a new tab)">View the demo website →</a>
-              </div>
-              <a class="sp-preview" href="/showcase/maison-aureole/" target="_blank" rel="noopener" aria-label="Preview Maison Auréole watches — opens the demo in a new tab">
-                <div class="shot-frame">
-                  <img class="shot-frame-img is-active" src="maison-aureole/preview.jpg" alt="Maison Auréole — three fictional watch finishes in a curved gallery" loading="lazy">
-                </div>
-              </a>
-            </div>
-          </div>
-
-          <!-- 12 VESPER -->
-          <div class="showcase-project">
-            <div class="sp-num" data-of="/ 14">12</div>
-            <div class="sp-body">
-              <div>
-                <p class="sp-category">Luxury retail / fragrance</p>
-                <h3 class="sp-name">VESPER</h3>
-                <p class="sp-desc">A fictional scent atelier where visitors blend top, heart and base notes to compose a signature fragrance.</p>
-                <p class="sp-demo">Demonstrates: an interactive scent composer, bottle-size selection and a downloadable scent card. AI-assisted imagery; no real products, sales or orders.</p>
-                <a class="learn sp-link" href="/showcase/vesper/" target="_blank" rel="noopener" aria-label="View VESPER demo website (opens in a new tab)">View the demo website →</a>
-              </div>
-              <a class="sp-preview" href="/showcase/vesper/" target="_blank" rel="noopener" aria-label="Preview VESPER scent atelier — opens the demo in a new tab">
-                <div class="shot-frame">
-                  <img class="shot-frame-img is-active" src="vesper/assets/hero.webp" alt="VESPER — the fictional VESPER scent atelier" loading="lazy">
-                </div>
-              </a>
-            </div>
-          </div>
-
-          <!-- 13 SKYWARD ATOLL -->
-          <div class="showcase-project">
-            <div class="sp-num" data-of="/ 14">13</div>
-            <div class="sp-body">
-              <div>
-                <p class="sp-category">Entertainment / theme park</p>
-                <h3 class="sp-name">Skyward Atoll</h3>
-                <p class="sp-desc">A fictional coastal theme park with three selectable roller coaster rides, from a sunset cliff drop to a luminous night ride.</p>
-                <p class="sp-demo">Demonstrates: three AI-generated cinematic front-seat previews, interactive stylised ride simulations and gentle-camera controls. Fictional concept; no real rides, tickets or bookings.</p>
-                <a class="learn sp-link" href="/showcase/skyward-atoll/" target="_blank" rel="noopener" aria-label="View Skyward Atoll demo website (opens in a new tab)">View the demo website →</a>
-              </div>
-              <a class="sp-preview" href="/showcase/skyward-atoll/" target="_blank" rel="noopener" aria-label="Preview Skyward Atoll theme park — opens the demo in a new tab">
-                <div class="shot-frame">
-                  <img class="shot-frame-img is-active" src="skyward-atoll/assets/hero.webp" alt="Skyward Atoll — the fictional Skyward Atoll theme park" loading="lazy">
-                </div>
-              </a>
-            </div>
-          </div>
-
-          <!-- 14 VORTICE -->
-          <div class="showcase-project">
-            <div class="sp-num" data-of="/ 14">14</div>
-            <div class="sp-body">
-              <div>
-                <p class="sp-category">Luxury automotive / concept atelier</p>
-                <h3 class="sp-name">VORTICE</h3>
-                <p class="sp-desc">A fictional bespoke hypercar atelier with selectable finishes, cockpit views and an alpine closed-course cinematic preview.</p>
-                <p class="sp-demo">Demonstrates: an interactive car configurator, selectable interior views, an engine sound preview and AI-generated driver-eye film with simulated telemetry. No real vehicle sales or bookings.</p>
-                <a class="learn sp-link" href="/showcase/vortice/" target="_blank" rel="noopener" aria-label="View VORTICE demo website (opens in a new tab)">View the demo website →</a>
-              </div>
-              <a class="sp-preview" href="/showcase/vortice/" target="_blank" rel="noopener" aria-label="Preview VORTICE concept car — opens the demo in a new tab">
-                <div class="shot-frame">
-                  <img class="shot-frame-img is-active" src="vortice/assets/hero.webp" alt="VORTICE — the fictional VORTICE concept car" loading="lazy">
-                </div>
-              </a>
-            </div>
-          </div>
+          </details>
 
         </div>
       </div>
