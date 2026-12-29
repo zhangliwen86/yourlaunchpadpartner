@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#092d35">
+<meta name="description" content="Skyward Atoll is an imaginary coastal theme park. Choose from three interactive roller coaster previews, from a cliff drop to a luminous night ride.">
+<title>SKYWARD ATOLL — The sky is not the limit.</title>
+<link rel="stylesheet" href="style.css"><script defer src="ride.js"></script><script defer src="main-tidal-clear.js"></script>
+</head>
+<body>
+<a class="skip" href="#ride">Skip to ride experiences</a>
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Skyward Atoll home"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M4 29 C13 4 36 4 40 24 M4 29 C17 18 27 17 40 24 M12 34 C25 36 33 31 40 24" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round"/><circle cx="31" cy="9" r="4" fill="#ffad5a"/></svg><span>SKYWARD<b>ATOLL</b><small>THEME PARK</small></span></a>
+  <button class="menu" aria-expanded="false" aria-controls="navlinks">Menu <span aria-hidden="true">☰</span></button>
+  <nav id="navlinks" aria-label="Main navigation"><a href="#the-park">The park</a><a href="#ride">Rides</a><a href="#visit">Your adventure</a></nav>
+  <a class="nav-cta" href="#ride">Experience a ride <span>↗</span></a>
+</header>
+<main id="top">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-shade"></div>
+  <div class="hero-inner">
+    <div class="eyebrow">An island beyond the ordinary <span class="line"></span></div>
+    <h1 id="hero-title">THE SKY<br>IS NOT<br><span>THE LIMIT.</span></h1>
+    <p>Climb above the coastline. Dive toward the sea. Chase the stars. Three extraordinary rides, one island of pure possibility.</p>
+    <a class="pill primary" href="#ride"><span class="play-icon">▶</span> Take the front seat</a>
+    <a class="hero-secondary" href="#the-park">Explore the park</a>
+  </div>
+  <div class="hero-bottom"><span>SKYWARD ATOLL<br><strong>THE COAST IS YOUR PLAYGROUND.</strong></span><div class="hero-stat"><b>03</b><span>signature<br>experiences</span></div><div class="vertical-label">01 / 03 &nbsp; • &nbsp; THE CLIFFS</div></div>
+  <div class="scroll-marker" aria-hidden="true"><span></span> SCROLL TO EXPLORE</div>
+</section>
+<section id="the-park" class="intro wrap">
+  <div class="intro-grid"><div><p class="kicker">Welcome to the Atoll</p><h2>One island.<br><span>Three ways to fly.</span></h2></div><div><p class="intro-copy">Beyond the turquoise shallows, a world of exhilarating moments unfolds. Discover rides built around three very different moods: dizzying heights, ocean-side speed and the wonder of night.</p><p class="small-note">A fictional park concept. Ride experiences are AI-generated cinematic previews and optional stylised simulations; no tickets are sold.</p></div></div>
+  <div class="three-ride" aria-label="Choose a signature ride">
+    <article class="ride-card active" style="--ride:#ee8545"><img src="assets/skyfall.webp" alt="Copper roller coaster diving over a dramatic coastal cliff" loading="lazy"><div class="card-gradient"></div><div class="card-top"><span>THE CLIFFS</span><span>01 / 03</span></div><div class="card-bottom"><span class="card-tag">EXTREME THRILL</span><h3>Skyfall</h3><p>A sweeping climb. A breathtaking dive.</p><button class="ride-select" data-choice="0" aria-label="Select Skyfall ride">Ride Skyfall <span>↗</span></button></div></article>
+    <article class="ride-card" style="--ride:#59d7c8"><img src="assets/tidal.webp" alt="A blue and teal roller coaster rushing across tropical water" loading="lazy"><div class="card-gradient"></div><div class="card-top"><span>THE LAGOON</span><span>02 / 03</span></div><div class="card-bottom"><span class="card-tag">HIGH THRILL</span><h3>Tidal Rush</h3><p>High-speed turns, curves and ocean views.</p><button class="ride-select" data-choice="1" aria-label="Select Tidal Rush ride">Ride Tidal Rush <span>↗</span></button></div></article>
+    <article class="ride-card" style="--ride:#d8b0ff"><img src="assets/aurora.webp" alt="A luminous purple roller coaster winding through a nighttime park" loading="lazy"><div class="card-gradient"></div><div class="card-top"><span>THE STARS</span><span>03 / 03</span></div><div class="card-bottom"><span class="card-tag">WONDER & THRILL</span><h3>Aurora Glide</h3><p>Twilight curves through a luminous world.</p><button class="ride-select" data-choice="2" aria-label="Select Aurora Glide ride">Ride Aurora Glide <span>↗</span></button></div></article>
+  </div>
+</section>
+<section id="ride" class="experience" aria-labelledby="ride-title">
+  <div class="wrap">
+    <div class="ride-heading"><div><p class="kicker light">The front-seat experience</p><h2 id="ride-title">Ready for<br>the <span>rush?</span></h2></div><p>Pick your ride and take in the breathtaking scenery from the front seat. Each cinematic preview is an original AI-generated ride film. Try fullscreen for the full effect.</p></div>
+    <div class="ride-tabs" aria-label="Select a ride">
+      <button class="ride-tab selected" data-index="0" aria-pressed="true"><span class="ride-dot"></span><span><b>Skyfall</b><small>Cliff dive</small></span></button>
+      <button class="ride-tab" data-index="1" aria-pressed="false"><span class="ride-dot"></span><span><b>Tidal Rush</b><small>Ocean launch</small></span></button>
+      <button class="ride-tab" data-index="2" aria-pressed="false"><span class="ride-dot"></span><span><b>Aurora Glide</b><small>Night flight</small></span></button>
+    </div>
+    <div class="ride-view-options"><span class="view-label">CHOOSE YOUR VIEW</span><div class="view-switch" role="group" aria-label="Experience mode"><button id="cinemaMode" aria-pressed="true">Cinematic POV</button><button id="simMode" aria-pressed="false">3D simulation</button></div></div>
+    <div class="ride-screen cinematic" id="rideScreen">
+      <video id="rideFilm" muted playsinline preload="metadata" poster="assets/ride/skyfall.webp" aria-label="Cinematic front-seat ride preview"></video>
+      <canvas id="coaster" hidden tabindex="0" aria-label="Interactive virtual front-seat roller coaster simulation"></canvas>
+      <div class="screen-vignette"></div>
+      <div class="hud"><div><span class="hud-label"><span class="pulse"></span> <span id="hudMode">CINEMATIC FRONT SEAT</span></span><strong id="hudRide">SKYFALL</strong></div><div class="speed" id="simSpeed" hidden><span id="speed">0</span><small>KM/H<br>SIMULATED</small></div><div class="cinema-badge" id="filmBadge">AI POV <span>·</span> 8 SEC</div></div>
+      <div class="ride-intro" id="rideIntro"><p class="screen-kicker" id="screenKicker">Skyward Atoll / Cinematic POV</p><h3 id="introName">Skyfall</h3><p id="introDesc">Climb the ridge at sunset, then plunge toward the sea.</p><button id="startRide" class="pill primary"><span class="play-icon">▶</span> Start the ride</button><p class="motion-note">Moving camera • May cause motion discomfort</p></div>
+      <div class="ride-control"><div class="track-status"><span id="phase">READY TO BOARD</span><span id="percent">0%</span></div><div class="progress"><div id="progressBar"></div></div><div class="controls-row"><button id="playPause" type="button" disabled aria-label="Pause ride">▶ Play</button><button id="restart" type="button" aria-label="Restart ride">↻ Restart</button><label class="gentle" for="gentle"><input type="checkbox" id="gentle"> <span id="gentleLabel">Gentle pace</span></label><button id="fullscreen" class="screen-btn" type="button" aria-label="Enter fullscreen">⛶ Fullscreen</button></div></div>
+    </div>
+    <p class="experience-note" id="rideStatus" aria-live="polite">AI-generated cinematic ride preview. No real ride footage. Pause or exit at any time.</p>
+    <div class="ride-facts"><div><small>YOUR EXPERIENCE</small><strong id="factName">Skyfall</strong></div><div><small>RIDE MOOD</small><strong id="factMood">Extreme</strong></div><div><small>SCENERY</small><strong id="factScene">Cliff & coast</strong></div><div><small>PREVIEW</small><strong id="factPreview">Cinematic POV · 8s</strong></div></div>
+  </div>
+</section>
+<section id="visit" class="visit wrap">
+  <div class="visit-copy"><p class="kicker">Plan your imaginary day</p><h2>From the first<br>light to the <span>last star.</span></h2><p>Begin above the coast, feel the speed of the lagoon in the afternoon, then return under a sky of shimmering lights.</p><a href="#ride" class="pill dark"><span class="play-icon">▶</span> Choose your adventure</a></div>
+  <div class="day-plan"><div class="day-row"><div class="time">DAYBREAK</div><span class="day-marker">01</span><div><h3>Rise with Skyfall</h3><p>Golden cliffs and an unforgettable drop.</p></div></div><div class="day-row"><div class="time">AFTERNOON</div><span class="day-marker">02</span><div><h3>Race the tides</h3><p>Twist through the blue of the lagoon.</p></div></div><div class="day-row"><div class="time">AFTER DARK</div><span class="day-marker">03</span><div><h3>Chase the aurora</h3><p>Glide beneath the sky at night.</p></div></div></div>
+</section>
+</main>
+<footer><div class="wrap footer-inner"><div class="brand footer-brand"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M4 29 C13 4 36 4 40 24 M4 29 C17 18 27 17 40 24 M12 34 C25 36 33 31 40 24" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round"/><circle cx="31" cy="9" r="4" fill="#ffad5a"/></svg><span>SKYWARD<b>ATOLL</b><small>THEME PARK</small></span></div><div><strong>Website concept by Your Launchpad Partner.</strong><p>Fictional park • AI-assisted artwork and cinematic films • Optional interactive simulations.<br>No ticket sales, real-world ride claims or bookings.</p></div><a href="#top">Back to top ↑</a></div></footer>
+</body></html>
